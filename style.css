@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #000;
+    overflow: hidden;
+    cursor: none; /* hides default cursor */
+}
+
+.trail {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    pointer-events: none; /* so it doesn’t block interactions */
+    mix-blend-mode: screen; /* makes colors blend nicely */
+}
